@@ -7,7 +7,7 @@ export const metadata = {
   description: "Toca los pastelitos que pasan arriba y haz que caigan en la bolsa del gatito. Cada 10s va más rápido. ¿Cuántos puedes colar?",
   alternates: { canonical: "https://www.viralisima.com/juegos/atrapa-pastelitos" },
   openGraph: {
-    title: "Atrapa Pastelitos — Viralísima",
+    title: "Atrapa Pastelitos | Viralísima",
     description: "Haz caer pastelitos en la bolsa del gatito. Suena miau cuando coles.",
     url: "https://www.viralisima.com/juegos/atrapa-pastelitos",
     images: [{ url: "/api/og?quiz=atrapa-pastelitos", width: 1200, height: 630 }],

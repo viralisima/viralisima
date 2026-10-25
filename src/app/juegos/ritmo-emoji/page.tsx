@@ -7,7 +7,7 @@ export const metadata = {
   description: "Sigue el patrón de emojis al ritmo",
   alternates: { canonical: "https://www.viralisima.com/juegos/ritmo-emoji" },
   openGraph: {
-    title: "Ritmo Emoji — Viralísima",
+    title: "Ritmo Emoji | Viralísima",
     description: "Sigue el patrón de emojis al ritmo",
     url: "https://www.viralisima.com/juegos/ritmo-emoji",
     images: [{ url: "/api/og?quiz=ritmo-emoji", width: 1200, height: 630 }],

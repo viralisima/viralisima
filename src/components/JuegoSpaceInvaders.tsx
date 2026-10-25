@@ -334,7 +334,7 @@ export default function JuegoSpaceInvaders() {
 
   const shareText =
     phase === "result"
-      ? `Hice ${finalScore} puntos en Space Invaders ${level(finalScore).emoji} — ¿defiendes la Tierra mejor que yo?`
+      ? `Hice ${finalScore} puntos en Space Invaders ${level(finalScore).emoji}. ¿Defiendes la Tierra mejor que yo?`
       : "";
 
   return (

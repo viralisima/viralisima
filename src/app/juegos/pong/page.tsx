@@ -8,7 +8,7 @@ export const metadata = {
     "El mítico Pong contra la máquina: devuelve la bola, que acelera con cada golpe. Aguanta todos los peloteos que puedas. Ranking global, gratis y sin registro.",
   alternates: { canonical: "https://www.viralisima.com/juegos/pong" },
   openGraph: {
-    title: "Pong — Viralísima",
+    title: "Pong | Viralísima",
     description: "Devuelve la bola a la máquina y aguanta el máximo de peloteos. El arcade original.",
     url: "https://www.viralisima.com/juegos/pong",
     images: [{ url: "/api/og?quiz=pong", width: 1200, height: 630 }],

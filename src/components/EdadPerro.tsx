@@ -40,7 +40,7 @@ export default function EdadPerro() {
   const doCalc = () => setComputed(humanAge);
 
   if (computed !== null) {
-    const shareText = `Mi perro de ${years} años tiene ${computed} años humanos 🐕 — viralisima.com/edad-perro`;
+    const shareText = `Mi perro de ${years} años tiene ${computed} años humanos 🐕 viralisima.com/edad-perro`;
     return (
       <div className="min-h-screen bg-gradient-to-br from-amber-400 via-orange-500 to-red-500 text-white">
         <div className="max-w-2xl mx-auto px-4 pt-10 pb-16">

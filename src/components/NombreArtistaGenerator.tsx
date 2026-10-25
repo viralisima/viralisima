@@ -107,7 +107,7 @@ export default function NombreArtistaGenerator() {
             Tu Nombre Artístico
           </h1>
           <p className="text-slate-600 mt-2">
-            Descubre cuál sería tu nombre de escenario. Elige género y dale a generar.
+            ¿Cuál sería tu nombre de escenario? Elige género y dale a generar.
           </p>
         </div>
 

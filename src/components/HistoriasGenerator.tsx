@@ -104,7 +104,7 @@ export default function HistoriasGenerator() {
 
   const share = (platform: "whatsapp" | "twitter") => {
     const urls = {
-      whatsapp: `https://wa.me/?text=${encodeURIComponent(text + " — viralisima.com/historias")}`,
+      whatsapp: `https://wa.me/?text=${encodeURIComponent(text + " viralisima.com/historias")}`,
       twitter: `https://twitter.com/intent/tweet?text=${encodeURIComponent(text.slice(0, 240) + "… @viralisima")}`,
     };
     window.open(urls[platform], "_blank");

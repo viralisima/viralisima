@@ -5,7 +5,7 @@ export const metadata = {
   description: "El gato tira cosas de la mesa cuando no lo miras. Pílalo.",
   alternates: { canonical: "https://www.viralisima.com/juegos/no-parpadees-con-el-gato" },
   openGraph: {
-    title: "No le quites el ojo al gato — Viralísima",
+    title: "No le quites el ojo al gato | Viralísima",
     description: "El gato tira cosas de la mesa cuando no lo miras. Pílalo.",
     url: "https://www.viralisima.com/juegos/no-parpadees-con-el-gato",
     images: [{ url: "/api/og?quiz=no-parpadees-con-el-gato", width: 1200, height: 630 }],

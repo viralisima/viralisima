@@ -27,7 +27,7 @@ function interpret(pct: number) {
   if (pct >= 75) return {
     level: "Tremenda conexión 🔥",
     bg: "from-orange-500 via-red-500 to-pink-600",
-    desc: "Encajáis muy bien. Hay chispa, hay risas, hay complicidad. No es perfecto — pero es real y sólido. Apuesta fuerte, vale la pena.",
+    desc: "Encajáis muy bien. Hay chispa, hay risas, hay complicidad. No es perfecto, pero es real y sólido. Apuesta fuerte, vale la pena.",
   };
   if (pct >= 60) return {
     level: "Compatibles 💫",
@@ -42,7 +42,7 @@ function interpret(pct: number) {
   return {
     level: "Requiere paciencia 🙂",
     bg: "from-sky-500 to-blue-600",
-    desc: "Sois muy diferentes — eso puede ser lo mejor o lo peor. Requiere respeto, paciencia y mucho diálogo. Pero nada imposible.",
+    desc: "Sois muy diferentes, y eso puede ser lo mejor o lo peor. Requiere respeto, paciencia y mucho diálogo. Pero nada imposible.",
   };
 }
 
@@ -58,7 +58,7 @@ export default function Compatibilidad() {
 
   if (result !== null && name1 && name2) {
     const info = interpret(result);
-    const shareText = `${name1} + ${name2} = ${result}% de compatibilidad 💕 — viralisima.com/compatibilidad`;
+    const shareText = `${name1} + ${name2} = ${result}% de compatibilidad 💕 viralisima.com/compatibilidad`;
     return (
       <div className={`min-h-screen bg-gradient-to-br ${info.bg} text-white`}>
         <div className="max-w-2xl mx-auto px-4 pt-10 pb-16">

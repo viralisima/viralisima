@@ -24,14 +24,14 @@ export async function generateMetadata({
   const url = `https://www.viralisima.com/quiz/${slug}/resultado/${resultId}`;
   const ogUrl = `/api/og?quiz=${slug}&result=${resultId}`;
   return {
-    title: `Me salió: ${result.title} — ${quiz.title}`,
+    title: `Me salió: ${result.title} | ${quiz.title}`,
     description: result.description,
     alternates: { canonical: url },
     // Páginas para compartir (~72 palabras): fuera del índice, que no cuenten como contenido fino (2026-10-16)
     robots: { index: false, follow: true },
     openGraph: {
       title: `${result.emoji} Me salió: ${result.title}`,
-      description: `${result.description} — ¿Y a ti?`,
+      description: `${result.description} ¿Y a ti?`,
       url,
       siteName: "Viralísima",
       type: "website",

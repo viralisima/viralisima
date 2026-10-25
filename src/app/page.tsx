@@ -4,7 +4,7 @@ import { BLOG } from "@/data/blog";
 
 export const metadata = {
   title:
-    "Viralísima — Quizzes, tests y generadores virales en español",
+    "Viralísima | Quizzes, tests y generadores virales en español",
   description:
     "Los quizzes, tests y generadores de memes/frases más virales en español. Gratis, sin registro, para toda LatAm y España.",
   alternates: { canonical: "https://www.viralisima.com/" },
@@ -75,7 +75,7 @@ const TOOLS = [
     slug: "aura",
     href: "/aura",
     title: "¿De qué color es tu aura?",
-    subtitle: "Descubre el color de tu energía según tu vibra. Resultado visual épico.",
+    subtitle: "El color de tu energía según tu vibra, en una imagen para compartir.",
     emoji: "🔮",
     coverGradient: "from-violet-500 via-fuchsia-500 to-rose-500",
     type: "Test",

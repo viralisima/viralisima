@@ -178,7 +178,7 @@ export default function JuegoSnake() {
     if (n >= 50) return { label: "NADA MAL", emoji: "⭐" };
     return { label: "APRENDIZ", emoji: "🌱" };
   };
-  const shareText = phase === "result" ? `Hice ${finalScore} puntos en Snake ${level(finalScore).emoji} — ¿me superas?` : "";
+  const shareText = phase === "result" ? `Hice ${finalScore} puntos en Snake ${level(finalScore).emoji}. ¿Me superas?` : "";
 
   return (
     <div className="min-h-[calc(100vh-3.5rem)] bg-black text-white">

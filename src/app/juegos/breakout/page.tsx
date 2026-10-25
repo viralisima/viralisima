@@ -8,7 +8,7 @@ export const metadata = {
     "El clásico Breakout: rebota la bola con la paleta y destruye todos los ladrillos. 3 vidas, niveles infinitos y ranking global. Gratis y sin registro.",
   alternates: { canonical: "https://www.viralisima.com/juegos/breakout" },
   openGraph: {
-    title: "Breakout — Viralísima",
+    title: "Breakout | Viralísima",
     description: "Rebota la bola y rompe todos los ladrillos. El arcade de siempre en tu móvil.",
     url: "https://www.viralisima.com/juegos/breakout",
     images: [{ url: "/api/og?quiz=breakout", width: 1200, height: 630 }],

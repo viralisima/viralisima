@@ -5,7 +5,7 @@ export const metadata = {
   description: "Juegos rápidos y adictivos: reflejos, memoria, velocidad de click. Bate tu récord y reta a tus amigos.",
   alternates: { canonical: "https://www.viralisima.com/juegos" },
   openGraph: {
-    title: "Mini-juegos — Viralísima",
+    title: "Mini-juegos | Viralísima",
     description: "Juegos rápidos para retar a tus amigos.",
     url: "https://www.viralisima.com/juegos",
     images: [{ url: "/api/og?quiz=juegos", width: 1200, height: 630 }],

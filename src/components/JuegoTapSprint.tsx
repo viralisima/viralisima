@@ -85,7 +85,7 @@ export default function JuegoTapSprint() {
   const cps = state === "result" ? (count / 10).toFixed(1) : "0";
   const shareText =
     state === "result"
-      ? `Hice ${count} clicks en 10s (${cps}/seg) ${level(count).emoji} — ¿puedes superarme?`
+      ? `Hice ${count} clicks en 10s (${cps}/seg) ${level(count).emoji}. ¿Puedes superarme?`
       : "";
 
   return (

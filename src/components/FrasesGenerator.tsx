@@ -14,7 +14,7 @@ const CATEGORIES = {
       "Tu vida empieza al final de tu zona de confort.",
       "El que se queja planta, el que actúa cosecha.",
       "Tu futuro es lo que haces ahora, no lo que planeas hacer mañana.",
-      "Las oportunidades no aparecen — las creas tú.",
+      "Las oportunidades no aparecen: las creas tú.",
       "Nadie viene a rescatarte. La buena noticia es que tampoco hace falta.",
       "El talento abre puertas, la disciplina las mantiene abiertas.",
     ],
@@ -30,7 +30,7 @@ const CATEGORIES = {
       "Prefiero una noche mala contigo que una buena con cualquiera.",
       "Si me enamoro contigo, me enamoro bien.",
       "Eres la persona que le diría 'yo la conocí antes' al mundo.",
-      "Contigo entendí que el amor no duele — el que duele no era amor.",
+      "Contigo entendí que el amor no duele: el que duele no era amor.",
       "Me gustas en estilo, forma y fondo.",
     ],
   },
@@ -53,12 +53,12 @@ const CATEGORIES = {
     label: "🧠 Reflexivo",
     phrases: [
       "A veces la paz cuesta más que el drama, pero siempre vale más.",
-      "No pierdes personas — depuras círculo.",
+      "No pierdes personas: depuras círculo.",
       "Crecer duele porque toca soltar quien fuiste.",
       "Lo que no te recuerda tu valor, está ocupando espacio en tu vida.",
       "La madurez llegó cuando dejé de explicarme con quien no quería entenderme.",
       "Tu vibra se nota más que tus palabras.",
-      "Nadie pierde a nadie — todos pertenecen a sí mismos.",
+      "Nadie pierde a nadie: todos pertenecen a sí mismos.",
       "El silencio también es respuesta. Y la más clara.",
       "Elige la paz. Siempre la paz.",
       "Me tomé el riesgo de ser yo, y gané.",
@@ -141,8 +141,8 @@ export default function FrasesGenerator() {
 
   const share = (platform: "whatsapp" | "twitter") => {
     const urls = {
-      whatsapp: `https://wa.me/?text=${encodeURIComponent(current + " — via viralisima.com/frases")}`,
-      twitter: `https://twitter.com/intent/tweet?text=${encodeURIComponent(current + " — via @viralisima")}`,
+      whatsapp: `https://wa.me/?text=${encodeURIComponent(current + " (vía viralisima.com/frases)")}`,
+      twitter: `https://twitter.com/intent/tweet?text=${encodeURIComponent(current + " (vía @viralisima)")}`,
     };
     window.open(urls[platform], "_blank");
   };

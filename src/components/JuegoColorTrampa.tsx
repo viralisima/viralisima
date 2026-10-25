@@ -126,7 +126,7 @@ export default function JuegoColorTrampa() {
 
   const shareText =
     state === "result"
-      ? `Conseguí ${score} aciertos en Color Trampa (test de Stroop) ${level(score).emoji} — ¿tu cerebro aguanta la trampa?`
+      ? `Conseguí ${score} aciertos en Color Trampa (test de Stroop) ${level(score).emoji}. ¿Tu cerebro aguanta la trampa?`
       : "";
 
   return (

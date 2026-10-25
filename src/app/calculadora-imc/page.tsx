@@ -8,7 +8,7 @@ export const metadata = {
     "Calcula tu IMC en segundos con tu peso y altura. Sabrás si estás en peso saludable, bajo peso, sobrepeso u obesidad.",
   alternates: { canonical: "https://www.viralisima.com/calculadora-imc" },
   openGraph: {
-    title: "Calculadora de IMC — Viralísima",
+    title: "Calculadora de IMC | Viralísima",
     description: "Peso + altura → IMC al instante.",
     url: "https://www.viralisima.com/calculadora-imc",
     images: [{ url: "/api/og?quiz=imc", width: 1200, height: 630 }],

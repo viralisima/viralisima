@@ -55,7 +55,7 @@ export const SIGNS: Sign[] = [
     personality: "Fuego puro. Eres impulsivo, valiente, directo. No te gusta perder tiempo: si algo te llama, vas. A veces te estrellas, pero te levantas más rápido que nadie.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Leo", "Sagitario", "Géminis"],
-    shareText: "Mi signo es ARIES ♈🔥 — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es ARIES ♈🔥. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "tauro",
@@ -65,17 +65,17 @@ export const SIGNS: Sign[] = [
     personality: "Terrestre, cabezota, sensorial. Disfrutas como pocos: buena comida, buena música, buena compañía. No te mueven con facilidad, y cuando amas, amas fuerte.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Virgo", "Capricornio", "Cáncer"],
-    shareText: "Mi signo es TAURO ♉🌿 — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es TAURO ♉🌿. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "geminis",
     name: "Géminis",
     emoji: "♊",
     dates: "21 may - 20 jun",
-    personality: "Mente veloz, mil intereses, nunca aburrido/a. Te adaptas a todo y a todos, lees el ambiente en segundos. A veces te acusan de inconstante, pero simplemente estás evolucionando.",
+    personality: "Mente veloz, mil intereses, nunca aburrido/a. Te adaptas a todo y a todos, lees el ambiente en segundos. A veces te acusan de inconstante, pero lo que haces es evolucionar.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Libra", "Acuario", "Aries"],
-    shareText: "Mi signo es GÉMINIS ♊💫 — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es GÉMINIS ♊💫. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "cancer",
@@ -85,7 +85,7 @@ export const SIGNS: Sign[] = [
     personality: "Sensible, intuitivo, protector. Tu hogar es tu refugio y cuidas a los tuyos como leche en fuego. Lees a la gente en 2 minutos. Tu emoción es tu superpoder.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Escorpio", "Piscis", "Tauro"],
-    shareText: "Mi signo es CÁNCER ♋🌙 — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es CÁNCER ♋🌙. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "leo",
@@ -95,7 +95,7 @@ export const SIGNS: Sign[] = [
     personality: "Rey o reina del escenario. Generoso/a, leal, con presencia que no pasa desapercibida. Brillas de forma natural y atraes miradas. Tu ego es grande, tu corazón también.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Aries", "Sagitario", "Géminis"],
-    shareText: "Mi signo es LEO ♌🦁 — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es LEO ♌🦁. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "virgo",
@@ -105,7 +105,7 @@ export const SIGNS: Sign[] = [
     personality: "Analítico/a, observador/a, detallista. Tu mente ve lo que los demás pasan por alto. Exigente contigo mismo/a, a veces demasiado. Cuando cuidas, cuidas perfecto.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Tauro", "Capricornio", "Cáncer"],
-    shareText: "Mi signo es VIRGO ♍🌿 — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es VIRGO ♍🌿. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "libra",
@@ -115,7 +115,7 @@ export const SIGNS: Sign[] = [
     personality: "Armonía, elegancia, diplomacia. Odias el conflicto y buscas que todos estén bien (a veces a costa tuya). Tienes un gusto estético impecable.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Géminis", "Acuario", "Leo"],
-    shareText: "Mi signo es LIBRA ♎⚖️ — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es LIBRA ♎⚖️. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "escorpio",
@@ -125,7 +125,7 @@ export const SIGNS: Sign[] = [
     personality: "Intenso/a, magnético/a, profundo/a. No haces nada a medias. Tu mirada atraviesa, tu lealtad no se compra, y tu rencor tampoco se olvida. Respeto ante todo.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Cáncer", "Piscis", "Capricornio"],
-    shareText: "Mi signo es ESCORPIO ♏🦂 — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es ESCORPIO ♏🦂. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "sagitario",
@@ -135,7 +135,7 @@ export const SIGNS: Sign[] = [
     personality: "Aventurero/a, optimista, sin filtros. Quieres ver mundo, aprender, reírte. No soportas mentiras ni límites. Vives rápido, amas intenso, te cuesta quedarte quieto/a.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Aries", "Leo", "Libra"],
-    shareText: "Mi signo es SAGITARIO ♐🏹 — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es SAGITARIO ♐🏹. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "capricornio",
@@ -145,7 +145,7 @@ export const SIGNS: Sign[] = [
     personality: "Disciplina pura. Te pones metas y no paras hasta lograrlas. Pareces serio/a pero tienes un humor seco genial. Madurez desde joven, legado siempre en mente.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Tauro", "Virgo", "Escorpio"],
-    shareText: "Mi signo es CAPRICORNIO ♑⛰️ — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es CAPRICORNIO ♑⛰️. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "acuario",
@@ -155,7 +155,7 @@ export const SIGNS: Sign[] = [
     personality: "Original, independiente, diferente. Piensas distinto y te encanta. Ves el futuro antes que los demás. Humanitario/a en el fondo, aunque a veces parezcas distante.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Géminis", "Libra", "Sagitario"],
-    shareText: "Mi signo es ACUARIO ♒💡 — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es ACUARIO ♒💡. ¿Y el tuyo? viralisima.com",
   },
   {
     id: "piscis",
@@ -165,7 +165,7 @@ export const SIGNS: Sign[] = [
     personality: "Soñador/a, empático/a, artístico/a. Sientes lo que otros no. Tu intuición casi nunca falla. Vives entre la realidad y tu mundo interior, y ese mundo es bellísimo.",
     predictions: { amor: P.amor_general, trabajo: P.trabajo_general, salud: P.salud_general, suerte: P.suerte_general },
     compatibilidad: ["Cáncer", "Escorpio", "Tauro"],
-    shareText: "Mi signo es PISCIS ♓🌊 — ¿y el tuyo? viralisima.com",
+    shareText: "Mi signo es PISCIS ♓🌊. ¿Y el tuyo? viralisima.com",
   },
 ];
 

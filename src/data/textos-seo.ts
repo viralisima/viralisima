@@ -337,7 +337,7 @@ export const TEXTOS: Record<string, TextoSeo> = {
     titulo: "Generador de nombre artístico",
     intro: [
       "El generador de nombre artístico te propone un nombre de escenario según el estilo de música que elijas: reggaetón, rap y trap, pop, rock, banda y regional o electrónica.",
-      "Cada estilo combina palabras y fórmulas típicas del género, así que un nombre de reggaetonero suena muy distinto a uno de banda de rock. Puedes generar tantos como quieras hasta encontrar uno que te guste para tu proyecto, tu perfil o simplemente para reírte con tus amigos.",
+      "Cada estilo combina palabras y fórmulas típicas del género, así que un nombre de reggaetonero suena muy distinto a uno de banda de rock. Puedes generar tantos como quieras hasta encontrar uno que te guste para tu proyecto, tu perfil o para reírte con tus amigos.",
     ],
     faq: [
       { q: "¿Puedo usar el nombre para mi grupo?", a: "Sí, aunque antes conviene buscarlo en redes y plataformas de música para comprobar que nadie lo usa ya." },

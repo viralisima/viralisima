@@ -7,7 +7,7 @@ export const metadata = {
   description: "Mide tus reflejos en milisegundos. Click cuando el círculo cambie de color. Gratis, sin registro.",
   alternates: { canonical: "https://www.viralisima.com/juegos/reflejos" },
   openGraph: {
-    title: "Test de Reflejos — Viralísima",
+    title: "Test de Reflejos | Viralísima",
     description: "¿Cuántos milisegundos tardas en reaccionar?",
     url: "https://www.viralisima.com/juegos/reflejos",
     images: [{ url: "/api/og?quiz=reflejos", width: 1200, height: 630 }],

@@ -114,7 +114,7 @@ export default function JuegoMemoria() {
   const level = sequence.length;
   const shareText =
     state === "gameOver"
-      ? `Llegué al nivel ${level - 1} en el juego de memoria 🧠 — ¿puedes superarme?`
+      ? `Llegué al nivel ${level - 1} en el juego de memoria 🧠. ¿Puedes superarme?`
       : "";
 
   return (

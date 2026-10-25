@@ -338,7 +338,7 @@ export default function JuegoAsteroides() {
 
   const shareText =
     phase === "result"
-      ? `Hice ${finalScore} puntos en Asteroides ${level(finalScore).emoji} — ¿superas mi récord?`
+      ? `Hice ${finalScore} puntos en Asteroides ${level(finalScore).emoji}. ¿Superas mi récord?`
       : "";
 
   return (

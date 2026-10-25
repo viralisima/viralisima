@@ -8,7 +8,7 @@ export const metadata = {
     "Ideas para tu username de Instagram, TikTok, Twitter y más. Mete tu nombre y elige un estilo. Gratis y sin registro.",
   alternates: { canonical: "https://www.viralisima.com/generadores/username" },
   openGraph: {
-    title: "Generador de Username — Viralísima",
+    title: "Generador de Username | Viralísima",
     description: "Encuentra el @ perfecto para tus redes.",
     url: "https://www.viralisima.com/generadores/username",
     images: [{ url: "/api/og?quiz=username", width: 1200, height: 630 }],

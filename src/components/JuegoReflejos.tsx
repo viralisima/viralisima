@@ -76,7 +76,7 @@ export default function JuegoReflejos() {
 
   const shareText =
     time !== null
-      ? `Mis reflejos: ${time}ms ${level(time).emoji} ${level(time).label} — ¿puedes superarme?`
+      ? `Mis reflejos: ${time}ms ${level(time).emoji} ${level(time).label}. ¿Puedes superarme?`
       : "";
 
   return (

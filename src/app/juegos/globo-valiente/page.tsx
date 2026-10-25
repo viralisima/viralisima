@@ -7,7 +7,7 @@ export const metadata = {
   description: "Infla, aguanta… ¿te plantas o revientas?",
   alternates: { canonical: "https://www.viralisima.com/juegos/globo-valiente" },
   openGraph: {
-    title: "Globo Valiente — Viralísima",
+    title: "Globo Valiente | Viralísima",
     description: "Infla, aguanta… ¿te plantas o revientas?",
     url: "https://www.viralisima.com/juegos/globo-valiente",
     images: [{ url: "/api/og?quiz=globo-valiente", width: 1200, height: 630 }],

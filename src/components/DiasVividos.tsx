@@ -28,7 +28,7 @@ export default function DiasVividos() {
   };
 
   if (result) {
-    const shareText = `He vivido ${result.days.toLocaleString("es-ES")} días 🎈 (${result.years} años exactos) — calcula el tuyo`;
+    const shareText = `He vivido ${result.days.toLocaleString("es-ES")} días 🎈 (${result.years} años exactos). Calcula el tuyo`;
     return (
       <div className="min-h-screen bg-gradient-to-br from-violet-500 via-fuchsia-500 to-pink-500 text-white">
         <div className="max-w-2xl mx-auto px-4 pt-10 pb-16">

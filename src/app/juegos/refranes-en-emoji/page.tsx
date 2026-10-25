@@ -7,7 +7,7 @@ export const metadata = {
   description: "Adivina el dicho escondido detrás de tres emojis antes de que se acabe el tiempo",
   alternates: { canonical: "https://www.viralisima.com/juegos/refranes-en-emoji" },
   openGraph: {
-    title: "Refranes en Emoji — Viralísima",
+    title: "Refranes en Emoji | Viralísima",
     description: "Adivina el dicho escondido detrás de tres emojis antes de que se acabe el tiempo",
     url: "https://www.viralisima.com/juegos/refranes-en-emoji",
     images: [{ url: "/api/og?quiz=refranes-en-emoji", width: 1200, height: 630 }],

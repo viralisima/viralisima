@@ -24,11 +24,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.viralisima.com"),
   title: {
-    default: "Viralísima — Quizzes virales en español",
+    default: "Viralísima | Quizzes virales en español",
     template: "%s | Viralísima",
   },
   description:
-    "Los quizzes, tests y generadores más virales en español. Descubre qué famoso eres, cuánto sabes de música y más. Gratis, sin registro.",
+    "Los quizzes, tests y generadores más virales en español. Qué famoso eres, cuánto sabes de música y más. Gratis, sin registro.",
   openGraph: {
     siteName: "Viralísima",
     locale: "es_ES",

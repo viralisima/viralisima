@@ -188,7 +188,7 @@ export default function JuegoPong() {
     if (n >= 10) return { label: "NADA MAL", emoji: "⭐" };
     return { label: "APRENDIZ", emoji: "🏓" };
   };
-  const shareText = phase === "result" ? `Aguanté ${finalScore} peloteos en Pong ${level(finalScore).emoji} — ¿ganas a la máquina mejor que yo?` : "";
+  const shareText = phase === "result" ? `Aguanté ${finalScore} peloteos en Pong ${level(finalScore).emoji}. ¿Ganas a la máquina mejor que yo?` : "";
 
   return (
     <div className="min-h-[calc(100vh-3.5rem)] bg-black text-white">

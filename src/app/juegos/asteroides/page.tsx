@@ -8,7 +8,7 @@ export const metadata = {
     "El clásico arcade de destruir asteroides con tu nave. Gira, propulsa y dispara. Niveles infinitos, ranking global. Gratis y sin registro.",
   alternates: { canonical: "https://www.viralisima.com/juegos/asteroides" },
   openGraph: {
-    title: "Asteroides — Viralísima",
+    title: "Asteroides | Viralísima",
     description: "Destruye asteroides con tu nave. El arcade de siempre, ahora en tu móvil.",
     url: "https://www.viralisima.com/juegos/asteroides",
     images: [{ url: "/api/og?quiz=asteroides", width: 1200, height: 630 }],

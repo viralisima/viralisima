@@ -155,7 +155,7 @@ export default function JuegoPalabrasEncadenadas() {
 
   const shareText =
     state === "result"
-      ? `Encadené ${score} palabras seguidas en Palabras Encadenadas ${level(score).emoji} — ¿cuántas haces tú?`
+      ? `Encadené ${score} palabras seguidas en Palabras Encadenadas ${level(score).emoji}. ¿Cuántas haces tú?`
       : "";
 
   const barColor =

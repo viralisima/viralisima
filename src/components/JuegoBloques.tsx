@@ -321,7 +321,7 @@ export default function JuegoBloques() {
 
   const shareText =
     phase === "result"
-      ? `Hice ${finalScore} puntos en Bloques ${level(finalScore).emoji} — ¿superas mi récord?`
+      ? `Hice ${finalScore} puntos en Bloques ${level(finalScore).emoji}. ¿Superas mi récord?`
       : "";
 
   return (

@@ -33,7 +33,7 @@ export default function Page() {
         </p>
         <ul>
           <li>
-            La <strong>calculadora de IMC</strong> es orientativa — consulta
+            La <strong>calculadora de IMC</strong> es orientativa: consulta
             siempre a un profesional de salud.
           </li>
           <li>
@@ -75,7 +75,7 @@ export default function Page() {
         <p>
           El nombre, logo, diseño y contenido original de Viralísima son
           propiedad de sus autores. Los memes que tú generes son tuyos. Las
-          fotos que subas al generador se procesan en tu navegador — no las
+          fotos que subas al generador se procesan en tu navegador y no las
           guardamos.
         </p>
 

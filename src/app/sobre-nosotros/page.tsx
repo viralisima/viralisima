@@ -99,7 +99,7 @@ export default function Page() {
         <h2>📱 Síguenos</h2>
         <p>
           Próximamente en Instagram, TikTok y Facebook. Mientras, comparte tus
-          resultados favoritos con tus amigos — es la mejor forma de apoyarnos.
+          resultados favoritos con tus amigos. Es la mejor forma de apoyarnos.
         </p>
 
         <p>
@@ -107,7 +107,7 @@ export default function Page() {
         </p>
 
         <p className="text-sm text-slate-500">
-          — El equipo de Viralísima
+          El equipo de Viralísima
         </p>
       </article>
     </main>
