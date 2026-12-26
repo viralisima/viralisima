@@ -3,12 +3,12 @@ import TextoSeo from "@/components/TextoSeo";
 import { textoCon } from "@/data/textos-seo";
 
 export const metadata = {
-  title: "Generador de frases virales para redes",
+  title: "Frases para Instagram, TikTok y WhatsApp",
   description:
-    "Genera captions, biografías y frases virales para Instagram, TikTok y WhatsApp en segundos. Divertidas, motivacionales, románticas, sarcásticas y más.",
+    "Frases para Instagram listas para copiar: motivacionales, románticas, sarcásticas, reflexivas, de fiesta, de autoestima y para la bio. Gratis.",
   alternates: { canonical: "https://www.viralisima.com/frases" },
   openGraph: {
-    title: "Generador de frases virales | Viralísima",
+    title: "Frases para Instagram, TikTok y WhatsApp | Viralísima",
     description: "La frase perfecta para tu próximo post.",
     url: "https://www.viralisima.com/frases",
     images: [{ url: "/api/og?quiz=frases", width: 1200, height: 630 }],

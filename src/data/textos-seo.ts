@@ -227,7 +227,7 @@ export const TEXTOS: Record<string, TextoSeo> = {
     ],
   },
   frases: {
-    titulo: "Generador de frases",
+    titulo: "Frases para Instagram, TikTok y WhatsApp",
     intro: [
       "El generador de frases te da ideas para el texto de una publicación, una historia o tu biografía de Instagram, TikTok o WhatsApp. Eliges el tono y te propone una frase; si no te convence, pides otra.",
       "Hay siete estilos: motivacional, romántico, sarcástico, reflexivo, fiesta, autoestima y frases para la bio de Instagram. Puedes copiar la frase con un toque y pegarla donde quieras. Son frases cortas, pensadas para leerse de un vistazo en el móvil.",
@@ -251,7 +251,7 @@ export const TEXTOS: Record<string, TextoSeo> = {
     ],
   },
   "edad-mental": {
-    titulo: "Calculadora de edad mental",
+    titulo: "Test de edad mental",
     intro: [
       "La calculadora de edad mental te hace 8 preguntas rápidas sobre tus gustos y tu forma de ver la vida y al final te da un número: la edad que «aparentas» por dentro.",
       "Cada respuesta tiene un valor y el resultado sale de la media de todas. Es un test para pasar el rato y comparar con amigos o con la familia, sin base científica. Lo divertido suele ser ver cómo cambia el resultado entre personas de la misma edad.",
@@ -346,7 +346,7 @@ export const TEXTOS: Record<string, TextoSeo> = {
     ],
   },
   "generadores/username": {
-    titulo: "Generador de username",
+    titulo: "Nombres para Instagram y TikTok",
     intro: [
       "El generador de username te da ideas de nombre de usuario para Instagram, TikTok, X y otras redes. Escribes tu nombre o un apodo, eliges un estilo y te propone varias opciones basadas en él.",
       "Hay seis estilos: estético, gamer, cool, minimal, divertido y profesional. Cada uno combina tu nombre con palabras, números o símbolos distintos. Copias el que te guste con un toque y lo pruebas en la red social, que te dirá si está libre.",

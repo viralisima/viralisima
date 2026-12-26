@@ -89,7 +89,7 @@ export default function UsernameGenerator() {
         <div className="text-center my-8">
           <div className="text-5xl mb-2">📱</div>
           <h1 className="text-3xl md:text-5xl font-black bg-gradient-to-r from-fuchsia-600 via-pink-500 to-orange-500 bg-clip-text text-transparent">
-            Generador de Username
+            Nombres para Instagram y TikTok
           </h1>
           <p className="text-slate-600 mt-2">
             Encuentra el @ perfecto para Instagram, TikTok, Twitter o donde quieras.

@@ -8,12 +8,12 @@ import { BLOG } from "@/data/blog";
 
 const TOOLS = [
   { href: "/memes", label: "🎨 Generador de memes" },
-  { href: "/frases", label: "💬 Frases virales" },
+  { href: "/frases", label: "💬 Frases para Instagram" },
   { href: "/generadores/nombre-artista", label: "🎤 Nombre artístico" },
   { href: "/historias", label: "📚 Historias cortas" },
   { href: "/edad-mental", label: "🧠 Edad mental" },
   { href: "/aura", label: "🔮 Color de tu aura" },
-  { href: "/generadores/username", label: "📱 Username redes" },
+  { href: "/generadores/username", label: "📱 Nombres para Instagram" },
   { href: "/compatibilidad", label: "💕 Compatibilidad" },
   { href: "/dias-vividos", label: "🎈 Días vividos" },
   { href: "/edad-perro", label: "🐕 Edad del perro" },

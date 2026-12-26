@@ -186,7 +186,7 @@ export default function EdadMental() {
           ← Viralísima
         </Link>
         <h1 className="mt-4 text-center text-base md:text-lg font-bold text-slate-700">
-          Calculadora de edad mental
+          Test de edad mental
         </h1>
         <div className="mt-4 mb-8">
           <div className="h-2 bg-slate-200 rounded-full overflow-hidden">

@@ -3,12 +3,12 @@ import TextoSeo from "@/components/TextoSeo";
 import { textoCon } from "@/data/textos-seo";
 
 export const metadata = {
-  title: "Generador de Username para Instagram y TikTok",
+  title: "Nombres para Instagram y TikTok: generador gratis",
   description:
-    "Ideas para tu username de Instagram, TikTok, Twitter y más. Mete tu nombre y elige un estilo. Gratis y sin registro.",
+    "Nombres para Instagram, TikTok y X a partir del tuyo: estéticos, gamer, cool, minimal, divertidos o profesionales. Gratis y sin registro.",
   alternates: { canonical: "https://www.viralisima.com/generadores/username" },
   openGraph: {
-    title: "Generador de Username | Viralísima",
+    title: "Nombres para Instagram y TikTok | Viralísima",
     description: "Encuentra el @ perfecto para tus redes.",
     url: "https://www.viralisima.com/generadores/username",
     images: [{ url: "/api/og?quiz=username", width: 1200, height: 630 }],
