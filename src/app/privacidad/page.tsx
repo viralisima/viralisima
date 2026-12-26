@@ -39,6 +39,11 @@ export default function Page() {
             identificamos usuarios individuales.
           </li>
           <li>
+            <strong>Partidas y rachas:</strong> se guardan en el almacenamiento
+            de tu navegador y no salen de él. Los dibujos de «Dibuja y la IA
+            adivina» se analizan en tu aparato y no se envían ni se guardan.
+          </li>
+          <li>
             <strong>Cookies técnicas</strong> necesarias para el funcionamiento
             del sitio.
           </li>

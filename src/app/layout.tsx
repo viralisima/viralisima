@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Archivo } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import Script from "next/script";
@@ -11,24 +11,20 @@ const ADSENSE_ID = "ca-pub-2858145565650267";
 const GA_ID = "G-L7MY2DFZLE";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const archivo = Archivo({
+  variable: "--font-archivo",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  axes: ["wdth"],
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.viralisima.com"),
   title: {
-    default: "Viralísima | Quizzes virales en español",
+    default: "Viralísima: juegos gratis en español",
     template: "%s | Viralísima",
   },
   description:
-    "Los quizzes, tests y generadores más virales en español. Qué famoso eres, cuánto sabes de música y más. Gratis, sin registro.",
+    "Juegos, tests y pasatiempos gratis en español: palabra del día, sudoku, solitario, ajedrez y juegos con IA. Sin registro.",
   openGraph: {
     siteName: "Viralísima",
     locale: "es_ES",
@@ -52,7 +48,7 @@ export default function RootLayout({
   return (
     <html
       lang="es"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${archivo.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <JsonLd

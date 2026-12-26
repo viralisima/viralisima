@@ -1,15 +1,35 @@
 # Viralísima
 
-> Quizzes de personalidad y de cultura general, juegos de navegador, herramientas divertidas y horóscopo semanal en español, para todos los públicos.
+> Juegos gratis de navegador en español: pasatiempos diarios, clásicos, juegos con IA que funciona dentro del navegador y juegos para grupos. También tests, herramientas y horóscopo semanal.
 
 Todo funciona en el navegador, gratis y sin registro. El registro con apodo y PIN es opcional y sólo sirve para guardar puntuaciones en los rankings de los juegos. Las calculadoras (IMC, edad del perro) muestran la fórmula que usan y no sustituyen la consulta con un médico o un veterinario.
 
 ## Secciones
 
-- [Portada con todos los quizzes y herramientas](https://www.viralisima.com/)
-- [Juegos con ranking](https://www.viralisima.com/juegos)
+- [Portada](https://www.viralisima.com/)
+- [Todos los juegos](https://www.viralisima.com/juegos)
+- [Tests y trivias](https://www.viralisima.com/tests)
 - [Horóscopo semanal](https://www.viralisima.com/horoscopo)
 - [Blog](https://www.viralisima.com/blog)
+
+## Juegos
+
+- [Palabra del día](https://www.viralisima.com/juegos/palabra-del-dia): Una palabra de cinco letras y seis intentos para dar con ella.
+- [Sudoku](https://www.viralisima.com/juegos/sudoku): El sudoku de hoy, y todos los que quieras en cuatro niveles.
+- [Solitario](https://www.viralisima.com/juegos/solitario): El solitario clásico. Toca una carta y va sola a su sitio.
+- [Sopa de letras](https://www.viralisima.com/juegos/sopa-de-letras): Diez palabras escondidas. Arrastra sobre las letras para marcarlas.
+- [Crucigrama](https://www.viralisima.com/juegos/crucigrama): Uno corto cada día, con definiciones para sonreír.
+- [Grupos](https://www.viralisima.com/juegos/grupos): Dieciséis palabras. Junta las cuatro que tienen algo en común.
+- [Buscaminas](https://www.viralisima.com/juegos/buscaminas): Abre todas las casillas que no tienen mina.
+- [Ajedrez contra la máquina](https://www.viralisima.com/juegos/ajedrez): Tres niveles, blancas o negras, y puedes deshacer.
+- [Dibuja y la IA adivina](https://www.viralisima.com/juegos/dibuja-y-la-ia-adivina): ¿Sabrá la IA qué has dibujado?
+- [Caliente o frío](https://www.viralisima.com/juegos/caliente-o-frio): Escribe una palabra y te decimos cuánto se acerca a la secreta. El 1 es la buena.
+- [Piedra, papel o tijera contra la IA](https://www.viralisima.com/juegos/piedra-papel-o-tijera): Cuanto más juegas, mejor te conoce.
+- [Dibujos y mandalas para colorear](https://www.viralisima.com/colorear): Elige un color y toca el dibujo. O imprímelo y píntalo en papel.
+- [Ruleta](https://www.viralisima.com/ruleta): Escribe las opciones, gira y que decida la suerte.
+- [Yo nunca nunca](https://www.viralisima.com/yo-nunca-nunca): Lee la frase en voz alta. Quien sí lo haya hecho, que lo confiese.
+- [Verdad o reto](https://www.viralisima.com/verdad-o-reto): Elige: contestar la verdad o cumplir el reto.
+- [¿Qué prefieres?](https://www.viralisima.com/que-prefieres): Dos opciones malas, o dos muy buenas. Hay que elegir una.
 
 ## Herramientas
 

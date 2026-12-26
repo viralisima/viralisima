@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Sobre Viralísima | Quiénes somos",
-  description: "La web de quizzes y generadores virales para todo el mundo hispano. Nuestra misión: que te rías y compartas.",
+  description: "Juegos, tests y pasatiempos gratis en español, sin registro. Qué hay en Viralísima y para quién está hecha.",
   robots: { index: true, follow: true },
 };
 
@@ -33,6 +33,15 @@ export default function Page() {
 
         <h2>🛠️ Qué encontrarás aquí</h2>
         <ul>
+          <li>
+            <strong>Juegos</strong>: palabra del día, sudoku, solitario,
+            crucigrama, ajedrez, sopa de letras y otros para jugar en grupo.
+          </li>
+          <li>
+            <strong>Juegos con IA</strong> que funciona en tu propio navegador:
+            una adivina lo que dibujas, otra mide el significado de las palabras
+            y otra aprende cómo juegas.
+          </li>
           <li>
             <strong>Tests y quizzes de personalidad</strong>: qué famoso eres,
             qué animal eres, qué sabor de helado te representa…
