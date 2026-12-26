@@ -1,4 +1,4 @@
-// El gato glotón: laberintos simétricos generados con semilla, croquetas y robots aspiradores.
+// Comecocos (antes «El gato glotón»): laberintos simétricos generados con semilla, croquetas y robots aspiradores.
 import { azar } from "@/lib/diario";
 export const W = 19, H = 21;
 export type Dir = 0 | 1 | 2 | 3; // derecha, abajo, izquierda, arriba

@@ -9,7 +9,7 @@ export const IA: Ficha[] = [
 ];
 export const ARCADE: Ficha[] = [
   { href: "/juegos/cubo-saltarin", titulo: "Cubo saltarín", corto: "Salta al ritmo de la música y no toques un pincho.", color: C.lila, dibujo: "salto" },
-  { href: "/juegos/gato-gloton", titulo: "El gato glotón", corto: "Un laberinto, muchas croquetas y robots aspiradores.", color: C.menta, dibujo: "gato" },
+  { href: "/juegos/comecocos", titulo: "Comecocos", corto: "Un laberinto, muchas croquetas y robots aspiradores.", color: C.menta, dibujo: "gato" },
 ];
 export const CLASICOS: Ficha[] = [
   { href: "/juegos/palabra-del-dia", titulo: "Palabra del día", corto: "Cinco letras y seis intentos.", color: C.menta, dibujo: "palabra", diario: "palabra-del-dia" },

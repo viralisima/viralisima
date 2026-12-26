@@ -67,14 +67,14 @@ function Partida() {
     <div className="mx-auto max-w-md">
       <p className="mb-2 flex justify-between font-semibold tabular-nums" role="status"><span>{v.puntos} puntos</span><span>Nivel {v.nivel}</span><span>Vidas: {v.vidas}</span></p>
       <div className="relative">
-        <canvas ref={lienzo} className={`block w-full border-[3px] border-tinta ${v.viva ? "touch-none" : ""}`} style={{ aspectRatio: `${W}/${H}` }} role="img" aria-label="Laberinto del gato glotón"
+        <canvas ref={lienzo} className={`block w-full border-[3px] border-tinta ${v.viva ? "touch-none" : ""}`} style={{ aspectRatio: `${W}/${H}` }} role="img" aria-label="Laberinto del comecocos"
           onPointerDown={(e) => { dedo.current = [e.clientX, e.clientY]; e.currentTarget.setPointerCapture(e.pointerId); }}
           onPointerMove={(e) => { const o = dedo.current; if (!o) return; const x = e.clientX - o[0], y = e.clientY - o[1]; if (Math.max(Math.abs(x), Math.abs(y)) < 18) return; gira(Math.abs(x) > Math.abs(y) ? (x > 0 ? 0 : 2) : y > 0 ? 1 : 3); dedo.current = [e.clientX, e.clientY]; }} onPointerUp={() => { dedo.current = null; }} />
         {!v.viva && <div className="absolute inset-0 grid place-content-center gap-3 bg-white/85 p-6 text-center"><p className="titulo text-3xl">{v.fin ? `${v.puntos} puntos` : "¿Listo para la cena?"}</p><p className="font-semibold">{v.fin ? `Llegaste al nivel ${v.nivel}. Tu récord: ${rec}` : "Desliza el dedo o usa las flechas"}</p><Boton tipo="fuerte" className="mx-auto" onClick={nueva}>{v.fin ? "Otra partida" : "Jugar"}</Boton></div>}
       </div>
       <div className="mx-auto mt-3 grid max-w-60 grid-cols-3 gap-1.5 md:hidden"><F d={3} t="Arriba" c="col-start-2" /><F d={2} t="Izquierda" c="col-start-1" /><F d={1} t="Abajo" c="" /><F d={0} t="Derecha" c="" /></div>
       <div className="mt-3 flex flex-wrap justify-center gap-2">{v.viva && <Boton aria-pressed={pausa} onClick={() => setPausa(!pausa)}>{pausa ? "Seguir" : "Pausa"}</Boton>}<Boton aria-pressed={son} onClick={() => setSon(!son)}>Sonido: {son ? "sí" : "no"}</Boton></div>
-      {v.fin && <div className="mt-3"><Compartir texto={`He hecho ${v.puntos} puntos con el gato glotón (nivel ${v.nivel})`} ruta="/juegos/gato-gloton" /></div>}
+      {v.fin && <div className="mt-3"><Compartir texto={`He hecho ${v.puntos} puntos en el comecocos (nivel ${v.nivel})`} ruta="/juegos/comecocos" /></div>}
     </div>
   );
 }
