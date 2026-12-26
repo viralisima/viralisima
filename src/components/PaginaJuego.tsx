@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { Pagina } from "@/data/juegos-nuevos";
-import { AMIGOS, CLASICOS, IA } from "@/data/catalogo";
+import { AMIGOS, ARCADE, CLASICOS, IA } from "@/data/catalogo";
 import JsonLd, { SITE } from "./JsonLd";
 import Rejilla from "./Rejilla";
 import TextoSeo from "./TextoSeo";
@@ -12,7 +12,7 @@ export const meta = (p: Pagina): Metadata => ({
 });
 
 export default function PaginaJuego({ p, children }: { p: Pagina; children: React.ReactNode }) {
-  const grupo = AMIGOS.some((f) => f.href === p.ruta) ? AMIGOS : IA.some((f) => f.href === p.ruta) ? IA : CLASICOS;
+  const grupo = AMIGOS.some((f) => f.href === p.ruta) ? AMIGOS : IA.some((f) => f.href === p.ruta) ? IA : ARCADE.some((f) => f.href === p.ruta) ? ARCADE : CLASICOS;
   const otros = [...grupo, ...CLASICOS, ...IA].filter((f, i, l) => f.href !== p.ruta && l.indexOf(f) === i).slice(0, 4);
   return (
     <main className="px-3 sm:px-4">

@@ -22,6 +22,9 @@ Todo funciona en el navegador, gratis y sin registro. El registro con apodo y PI
 - [Grupos](https://www.viralisima.com/juegos/grupos): Dieciséis palabras. Junta las cuatro que tienen algo en común.
 - [Buscaminas](https://www.viralisima.com/juegos/buscaminas): Abre todas las casillas que no tienen mina.
 - [Ajedrez contra la máquina](https://www.viralisima.com/juegos/ajedrez): Tres niveles, blancas o negras, y puedes deshacer.
+- [Todos los minijuegos en una pantalla](https://www.viralisima.com/minijuegos)
+- [Cubo saltarín](https://www.viralisima.com/juegos/cubo-saltarin): Saltar pinchos al ritmo de la música, tres niveles y uno sin fin.
+- [El gato glotón](https://www.viralisima.com/juegos/gato-gloton): Laberinto de comer croquetas y escapar de robots aspiradores.
 - [Mahjong](https://www.viralisima.com/juegos/mahjong): Solitario de 72, 112 o 144 fichas, siempre con solución.
 - [Damas](https://www.viralisima.com/juegos/damas): Reglas españolas, contra la máquina o para dos.
 - [Dominó](https://www.viralisima.com/juegos/domino): Mano a mano o por parejas, a 100 puntos.

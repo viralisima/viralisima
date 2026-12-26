@@ -7,6 +7,10 @@ export const IA: Ficha[] = [
   { href: "/juegos/caliente-o-frio", titulo: "Caliente o frío", corto: "Busca la palabra secreta por su significado.", color: C.mandarina, dibujo: "caliente", diario: "caliente-o-frio" },
   { href: "/juegos/piedra-papel-o-tijera", titulo: "Piedra, papel o tijera", corto: "La IA aprende tus manías mientras juegas.", color: C.chicle, dibujo: "ppt" },
 ];
+export const ARCADE: Ficha[] = [
+  { href: "/juegos/cubo-saltarin", titulo: "Cubo saltarín", corto: "Salta al ritmo de la música y no toques un pincho.", color: C.lila, dibujo: "salto" },
+  { href: "/juegos/gato-gloton", titulo: "El gato glotón", corto: "Un laberinto, muchas croquetas y robots aspiradores.", color: C.menta, dibujo: "gato" },
+];
 export const CLASICOS: Ficha[] = [
   { href: "/juegos/palabra-del-dia", titulo: "Palabra del día", corto: "Cinco letras y seis intentos.", color: C.menta, dibujo: "palabra", diario: "palabra-del-dia" },
   { href: "/juegos/sudoku", titulo: "Sudoku", corto: "El de hoy y cuatro niveles.", color: C.cielo, dibujo: "sudoku", diario: "sudoku" },
@@ -31,7 +35,7 @@ export const AMIGOS: Ficha[] = [
   { href: "/ruleta", titulo: "Ruleta", corto: "Pon nombres u opciones y gira.", color: C.lila, dibujo: "ruleta" },
 ];
 export const DIARIOS = [...CLASICOS, ...IA].filter((f) => f.diario);
-export const NUEVOS = [...IA, ...CLASICOS, ...AMIGOS];
+export const NUEVOS = [...ARCADE, ...IA, ...CLASICOS, ...AMIGOS];
 /** Variantes con página propia que se enlazan desde /colorear, no desde las rejillas. */
 export const VARIANTES = ["/colorear/por-numeros", "/colorear/navidad"];
 

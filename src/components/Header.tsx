@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Racha } from "./Hoy";
 
-const MENU: [string, string][] = [["/#hoy", "Hoy"], ["/juegos", "Juegos"], ["/juegos#ia", "Con IA"], ["/juegos#amigos", "Con amigos"], ["/tests", "Tests"], ["/#utiles", "Útiles"]];
+const MENU: [string, string][] = [["/#hoy", "Hoy"], ["/juegos", "Juegos"], ["/minijuegos", "Minijuegos"], ["/juegos#ia", "Con IA"], ["/juegos#amigos", "Con amigos"], ["/tests", "Tests"], ["/#utiles", "Útiles"]];
 
 export default function Header() {
   return (

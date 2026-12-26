@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const fijas: [string, number][] = [
     ["", 1], ["/edad-perro", 0.9], ["/dias-vividos", 0.9], ["/calculadora-imc", 0.9], ["/compatibilidad", 0.9],
     ["/edad-mental", 0.9], ["/aura", 0.9], ["/generadores/nombre-artista", 0.9], ["/generadores/username", 0.9],
-    ["/memes", 0.8], ["/frases", 0.8], ["/historias", 0.8], ["/juegos", 0.9], ["/tests", 0.8], ["/blog", 0.8],
+    ["/memes", 0.8], ["/frases", 0.8], ["/historias", 0.8], ["/juegos", 0.9], ["/minijuegos", 0.9], ["/tests", 0.8], ["/blog", 0.8],
     ["/sobre-nosotros", 0.3], ["/contacto", 0.3], ["/privacidad", 0.2], ["/terminos", 0.2],
   ];
 

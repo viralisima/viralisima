@@ -6,7 +6,7 @@ import { GRUPOS } from "@/data/grupos";
 import { PISTAS } from "@/data/pistas";
 import { PALABRAS5 } from "@/data/palabras5";
 import { TEMAS_SOPA } from "@/data/sopas";
-import { NUEVOS } from "@/data/catalogo";
+import { NUEVOS, VARIANTES } from "@/data/catalogo";
 import { PAGINAS } from "@/data/juegos-nuevos";
 import { modulo, numeroDeDia, racha, sinTildes } from "@/lib/diario";
 import { elegir } from "@/juegos/ajedrez.worker";
@@ -83,5 +83,5 @@ p("caliente o frío", () => {
 });
 p("mandalas y páginas", () => {
   for (let s = 0; s < 50; s++) mandala(s).forEach((f) => assert.ok(!/NaN|Infinity/.test(f.d)));
-  assert.deepEqual(new Set(NUEVOS.map((f) => f.href)), new Set(Object.values(PAGINAS).map((x) => x.ruta)));
+  assert.deepEqual(new Set([...NUEVOS.map((f) => f.href), ...VARIANTES]), new Set(Object.values(PAGINAS).map((x) => x.ruta)));
 });

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Rejilla, { Lista } from "@/components/Rejilla";
-import { AMIGOS, CLASICOS, EMOJI, IA } from "@/data/catalogo";
+import { AMIGOS, ARCADE, CLASICOS, EMOJI, IA } from "@/data/catalogo";
 import { GAMES } from "@/lib/leaderboard";
 
 export const metadata = {
@@ -17,6 +17,7 @@ export default function Page() {
       <p className="mt-3 text-lg">Se juegan en el navegador del móvil o del ordenador. <Link href="/perfil" className="enlace">Reservar un apodo para los rankings</Link></p>
       <H>Los de siempre</H><Rejilla fichas={CLASICOS} />
       <H id="ia">Con IA</H><Rejilla fichas={IA} />
+      <H id="arcade">Arcade</H><Rejilla fichas={ARCADE} />
       <H id="amigos">Con amigos</H><Rejilla fichas={AMIGOS} />
       <H id="rapidos">Partidas de un minuto</H>
       <Lista items={Object.entries(GAMES).map(([s, g]) => [`/juegos/${s}`, g.label, EMOJI[s] ?? "🎮"])} />

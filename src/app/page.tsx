@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Hoy from "@/components/Hoy";
 import Rejilla, { Lista } from "@/components/Rejilla";
-import { AMIGOS, CLASICOS, EMOJI, IA, TESTS, UTILES } from "@/data/catalogo";
+import { AMIGOS, ARCADE, CLASICOS, EMOJI, IA, TESTS, UTILES } from "@/data/catalogo";
 import { BLOG } from "@/data/blog";
 import { QUIZZES } from "@/data/quizzes";
 import { PizarraPortada } from "@/juegos/Dibuja";
@@ -36,6 +36,7 @@ export default function Home() {
       </section>
       <section id="hoy" className="mx-auto max-w-6xl scroll-mt-4 px-4 pt-12"><Hoy /></section>
       <Bloque titulo="Juegos con IA"><Rejilla fichas={IA} /></Bloque>
+      <Bloque titulo="Arcade" mas={["/minijuegos", "Ver todos los minijuegos"]}><Rejilla fichas={ARCADE} /></Bloque>
       <Bloque titulo="Los de siempre" mas={["/juegos", "Ver todos los juegos"]}><Rejilla fichas={CLASICOS.filter((f) => !f.diario)} /></Bloque>
       <Bloque titulo="Para jugar con amigos"><Rejilla fichas={AMIGOS} /></Bloque>
       <Bloque titulo="Partidas de un minuto"><Lista items={rapidos.slice(0, 15)} /></Bloque>
