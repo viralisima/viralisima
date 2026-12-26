@@ -14,11 +14,17 @@ export const CLASICOS: Ficha[] = [
   { href: "/juegos/grupos", titulo: "Grupos", corto: "Dieciséis palabras, cuatro grupos.", color: C.chicle, dibujo: "grupos", diario: "grupos" },
   { href: "/juegos/sopa-de-letras", titulo: "Sopa de letras", corto: "Diez temas, también para imprimir.", color: C.mandarina, dibujo: "sopa", diario: "sopa-de-letras" },
   { href: "/juegos/solitario", titulo: "Solitario", corto: "El clásico de cartas.", color: C.menta, dibujo: "solitario" },
+  { href: "/juegos/mahjong", titulo: "Mahjong", corto: "Tres tableros, siempre con solución.", color: C.chicle, dibujo: "mahjong" },
   { href: "/juegos/ajedrez", titulo: "Ajedrez", corto: "Contra la máquina, en tres niveles.", color: C.lila, dibujo: "ajedrez" },
+  { href: "/juegos/damas", titulo: "Damas", corto: "Contra la máquina o entre dos.", color: C.yema, dibujo: "damas" },
+  { href: "/juegos/domino", titulo: "Dominó", corto: "Mano a mano o por parejas.", color: C.menta, dibujo: "domino" },
   { href: "/juegos/buscaminas", titulo: "Buscaminas", corto: "Con banderas y tres tamaños.", color: C.lila, dibujo: "minas" },
-  { href: "/colorear", titulo: "Colorear", corto: "Mandalas y dibujos, en pantalla o en papel.", color: C.cielo, dibujo: "colorear" },
+  { href: "/colorear", titulo: "Colorear", corto: "Mandalas, por números y de Navidad.", color: C.cielo, dibujo: "colorear" },
+  { href: "/juegos/rompecabezas", titulo: "Rompecabezas", corto: "De 9 a 49 piezas, o con tu foto.", color: C.mandarina, dibujo: "rompecabezas" },
 ];
 export const AMIGOS: Ficha[] = [
+  { href: "/juegos/impostor", titulo: "El impostor", corto: "Un móvil, una palabra y alguien que miente.", color: C.mandarina, dibujo: "impostor" },
+  { href: "/juegos/bingo", titulo: "Bingo en casa", corto: "Canta los números e imprime cartones.", color: C.cielo, dibujo: "bingo" },
   { href: "/yo-nunca-nunca", titulo: "Yo nunca nunca", corto: "45 frases para confesar.", color: C.chicle, dibujo: "nunca" },
   { href: "/verdad-o-reto", titulo: "Verdad o reto", corto: "Preguntas y pruebas para el grupo.", color: C.menta, dibujo: "reto" },
   { href: "/que-prefieres", titulo: "¿Qué prefieres?", corto: "Dilemas para votar entre todos.", color: C.yema, dibujo: "prefieres" },
@@ -26,6 +32,8 @@ export const AMIGOS: Ficha[] = [
 ];
 export const DIARIOS = [...CLASICOS, ...IA].filter((f) => f.diario);
 export const NUEVOS = [...IA, ...CLASICOS, ...AMIGOS];
+/** Variantes con página propia que se enlazan desde /colorear, no desde las rejillas. */
+export const VARIANTES = ["/colorear/por-numeros", "/colorear/navidad"];
 
 /** Juegos rápidos anteriores. El nombre sale de lib/leaderboard; aquí va el emoji. */
 export const EMOJI: Record<string, string> = {

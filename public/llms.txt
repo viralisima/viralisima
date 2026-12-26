@@ -22,6 +22,14 @@ Todo funciona en el navegador, gratis y sin registro. El registro con apodo y PI
 - [Grupos](https://www.viralisima.com/juegos/grupos): Dieciséis palabras. Junta las cuatro que tienen algo en común.
 - [Buscaminas](https://www.viralisima.com/juegos/buscaminas): Abre todas las casillas que no tienen mina.
 - [Ajedrez contra la máquina](https://www.viralisima.com/juegos/ajedrez): Tres niveles, blancas o negras, y puedes deshacer.
+- [Mahjong](https://www.viralisima.com/juegos/mahjong): Solitario de 72, 112 o 144 fichas, siempre con solución.
+- [Damas](https://www.viralisima.com/juegos/damas): Reglas españolas, contra la máquina o para dos.
+- [Dominó](https://www.viralisima.com/juegos/domino): Mano a mano o por parejas, a 100 puntos.
+- [Rompecabezas](https://www.viralisima.com/juegos/rompecabezas): De 9 a 49 piezas, con dibujos o con una foto propia.
+- [Bingo en casa](https://www.viralisima.com/juegos/bingo): Canta números con voz, imprime cartones de 90 y 75 bolas y los comprueba.
+- [El impostor](https://www.viralisima.com/juegos/impostor): Para 3 a 12 jugadores con un solo móvil.
+- [Colorear por números](https://www.viralisima.com/colorear/por-numeros): Once dibujos y mandalas.
+- [Dibujos de Navidad para colorear](https://www.viralisima.com/colorear/navidad): En pantalla o para imprimir.
 - [Dibuja y la IA adivina](https://www.viralisima.com/juegos/dibuja-y-la-ia-adivina): ¿Sabrá la IA qué has dibujado?
 - [Caliente o frío](https://www.viralisima.com/juegos/caliente-o-frio): Escribe una palabra y te decimos cuánto se acerca a la secreta. El 1 es la buena.
 - [Piedra, papel o tijera contra la IA](https://www.viralisima.com/juegos/piedra-papel-o-tijera): Cuanto más juegas, mejor te conoce.

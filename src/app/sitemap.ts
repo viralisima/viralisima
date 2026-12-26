@@ -3,7 +3,7 @@ import { QUIZZES } from "@/data/quizzes";
 import { SIGNS } from "@/data/horoscopo";
 import { BLOG } from "@/data/blog";
 import { GAMES as JUEGOS } from "@/lib/leaderboard";
-import { NUEVOS } from "@/data/catalogo";
+import { NUEVOS, VARIANTES } from "@/data/catalogo";
 
 // 2026-10-16: fuera las páginas de resultado de quiz y los rankings (noindex, contenido fino) y fuera el
 // lastmod falso (antes todas llevaban la hora del build). Sólo llevan fecha el blog (la del post) y el
@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...NUEVOS.map((f) => ({ url: `${base}${f.href}`, priority: 0.9 })),
+    ...VARIANTES.map((v) => ({ url: `${base}${v}`, priority: 0.8 })),
     ...fijas.map(([ruta, priority]) => ({ url: `${base}${ruta}`, priority })),
     { url: `${base}/horoscopo`, lastModified: hoy, changeFrequency: "daily" as const, priority: 0.8 },
     ...SIGNS.map((s) => ({ url: `${base}/horoscopo/${s.id}`, lastModified: hoy, changeFrequency: "daily" as const, priority: 0.7 })),

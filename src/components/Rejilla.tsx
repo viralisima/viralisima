@@ -12,7 +12,7 @@ export function Tablero({ f, extra }: { f: Ficha; extra?: React.ReactNode }) {
   );
 }
 export default function Rejilla({ fichas }: { fichas: Ficha[] }) {
-  return <div className={`grid grid-cols-2 gap-x-3 gap-y-6 md:gap-x-5 ${fichas.length === 3 ? "max-md:[&>:first-child]:col-span-2 md:grid-cols-3" : "md:grid-cols-4"}`}>{fichas.map((f) => <Tablero key={f.href} f={f} />)}</div>;
+  return <div className={`grid grid-cols-2 gap-x-3 gap-y-6 md:gap-x-5 ${fichas.length === 3 ? "max-md:[&>:first-child]:col-span-2 md:grid-cols-3" : fichas.length === 6 || fichas.length === 9 ? "md:grid-cols-3" : "md:grid-cols-4"}`}>{fichas.map((f) => <Tablero key={f.href} f={f} />)}</div>;
 }
 export function Lista({ items }: { items: [string, string, string][] }) {
   return (
