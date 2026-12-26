@@ -2,13 +2,11 @@ import type { Metadata } from "next";
 import { Archivo } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import Script from "next/script";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Cookies from "@/components/Cookies";
 import JsonLd, { ORGANIZACION, SITE } from "@/components/JsonLd";
 
-const ADSENSE_ID = "ca-pub-2858145565650267";
-const GA_ID = "G-L7MY2DFZLE";
 import "./globals.css";
 
 const archivo = Archivo({
@@ -38,6 +36,8 @@ export const metadata: Metadata = {
   verification: {
     google: "fHIn0dZ8fDrZNNW34_CxtqNLLweR5HFfLuQLH4EtQvE",
   },
+  // AdSense reconoce el sitio por esta etiqueta: su script ya sólo se carga con permiso
+  other: { "google-adsense-account": "ca-pub-2858145565650267" },
 };
 
 export default function RootLayout({
@@ -72,24 +72,7 @@ export default function RootLayout({
         <Footer />
         <Analytics />
         <SpeedInsights />
-        <Script
-          async
-          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_ID}`}
-          crossOrigin="anonymous"
-          strategy="afterInteractive"
-        />
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-          strategy="afterInteractive"
-        />
-        <Script id="ga-init" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${GA_ID}', { anonymize_ip: true });
-          `}
-        </Script>
+        <Cookies />
       </body>
     </html>
   );

@@ -51,6 +51,8 @@ export async function submitScore(game: GameSlug, name: string, score: number) {
   const clean = sanitizeName(name);
   if (!clean) throw new Error("invalid_name");
   if (!Number.isFinite(score) || score <= 0) throw new Error("invalid_score");
+  // Nadie reacciona en menos de 100 ms: es un toque adelantado o un envío manipulado
+  if (game === "reflejos" && score < 100) throw new Error("invalid_score");
 
   // Si el mismo usuario ya tiene score, conservamos solo el mejor
   const existing = await redis.zscore(key(game), clean);

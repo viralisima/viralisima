@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BotonCookies } from "@/components/Cookies";
 
 export const metadata = {
   title: "Política de Privacidad",
@@ -16,7 +17,7 @@ export default function Page() {
 
         <h1>Política de Privacidad</h1>
         <p>
-          <em>Última actualización: 12 de abril de 2026</em>
+          <em>Última actualización: 26 de diciembre de 2026</em>
         </p>
 
         <p>
@@ -44,19 +45,21 @@ export default function Page() {
             adivina» se analizan en tu aparato y no se envían ni se guardan.
           </li>
           <li>
-            <strong>Cookies técnicas</strong> necesarias para el funcionamiento
-            del sitio.
+            <strong>Google Analytics</strong>, sólo si lo aceptas: páginas
+            visitadas, país aproximado y tipo de aparato, con cookies.
           </li>
           <li>
-            <strong>Publicidad (futuro):</strong> si activamos Google AdSense,
-            Google podrá usar cookies para mostrar anuncios personalizados según
-            tu navegación.
+            <strong>Publicidad de Google AdSense</strong>, sólo si la aceptas.
+          </li>
+          <li>
+            <strong>Rankings:</strong> si guardas una puntuación, el apodo que
+            escribas y la marca se publican en el ranking de ese juego.
           </li>
         </ul>
 
         <h2>2. ¿Qué NO hacemos?</h2>
         <ul>
-          <li>No vendemos ni compartimos tus datos con terceros.</li>
+          <li>No vendemos tus datos. Google sólo los recibe si aceptas sus cookies.</li>
           <li>
             No requerimos registro. Puedes usar Viralísima sin dar tu nombre,
             email ni teléfono.
@@ -67,17 +70,29 @@ export default function Page() {
           </li>
         </ul>
 
-        <h2>3. Google AdSense (si está activo)</h2>
+        <h2 id="cookies">3. Cookies</h2>
         <p>
-          Podemos mostrar anuncios de Google AdSense. Google y sus socios usan
-          cookies para personalizar anuncios según tu historial de navegación.
-          Puedes desactivar la publicidad personalizada en{" "}
-          <a
-            href="https://adssettings.google.com/"
-            target="_blank"
-            rel="noopener"
-          >
-            adssettings.google.com
+          Al entrar te preguntamos si aceptas las cookies de Google. Hasta que
+          no dices que sí, no se carga ni Google Analytics ni Google AdSense.
+          Puedes aceptar sólo una de las dos cosas, y la web funciona igual si
+          las rechazas. Tu respuesta se guarda un año en tu navegador.
+        </p>
+        <ul>
+          <li>
+            <strong>_ga y _ga_*</strong> (Google Analytics): distinguen una
+            visita de otra para contarlas. Duran hasta dos años.
+          </li>
+          <li>
+            <strong>__gads, __gpi, IDE y similares</strong> (Google AdSense):
+            eligen y miden los anuncios, que pueden ser personalizados. Duran
+            hasta trece meses.
+          </li>
+        </ul>
+        <p>
+          Para cambiar de opinión: <BotonCookies className="cursor-pointer font-bold underline" />.
+          Google explica qué hace con estos datos en{" "}
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">
+            su página para sitios asociados
           </a>
           .
         </p>
